@@ -1,0 +1,9 @@
+fitur,jenis,makna
+temp_delta_from_lag,selisih,Perubahan suhu saat ini dibandingkan suhu satu jam sebelumnya
+temp_rolling_mean_3h,agregasi,Rata-rata suhu dalam rentang tiga jam terakhir
+humidity_wind_interaction,interaksi,Interaksi antara kelembapan udara dan kecepatan angin
+hour_sin,waktu siklik,Representasi jam menggunakan fungsi sinus dalam siklus 24 jam
+hour_cos,waktu siklik,Representasi jam menggunakan fungsi cosinus dalam siklus 24 jam
+is_night,flag biner,Penanda apakah pengamatan termasuk waktu malam
+is_wet_hour,flag biner,Penanda apakah terjadi hujan pada waktu pengamatan
+humidity_category,kategori domain,"Pengelompokan kelembapan menjadi rendah, sedang, dan tinggi"

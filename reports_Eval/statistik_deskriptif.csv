@@ -1,0 +1,9 @@
+,Mean,Median,Std,IQR,Skewness
+temperature_2m,22.428,21.6,2.499,3.8,0.686
+relative_humidity_2m,82.582,88.0,14.008,21.0,-0.845
+precipitation,0.223,0.0,0.895,0.1,7.497
+wind_speed_10m,5.87,4.8,4.047,4.6,1.327
+cloud_cover,92.094,100.0,18.958,3.0,-2.828
+surface_pressure,909.913,909.9,1.487,2.1,0.065
+temperature_lag_1h,22.437,21.6,2.511,3.8,0.675
+target_temperature_next_1h,22.437,21.6,2.512,3.8,0.675

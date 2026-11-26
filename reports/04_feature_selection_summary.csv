@@ -1,0 +1,3 @@
+jenis_model,jumlah_fitur,MAE,RMSE,R2
+Fitur Hasil Voting,9.4,0.51921,0.748176,0.906695
+Semua Fitur,20.0,0.517417,0.738023,0.909302

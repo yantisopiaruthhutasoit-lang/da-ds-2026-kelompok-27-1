@@ -1,0 +1,12 @@
+fitur;keputusan;alasan
+hour_cos;Dipertahankan;Tetap digunakan untuk evaluasi model
+humidity_category_code;Dipertahankan;Berkaitan dengan relative_humidity_2m karena berasal dari kategorisasi kelembapan
+humidity_wind_interaction;Dipertahankan;Memiliki VIF tinggi karena merupakan fitur interaksi kelembapan dan angin
+is_night;Dipertahankan;Tetap digunakan untuk evaluasi model
+is_wet_hour;Dipertahankan;Tetap digunakan untuk evaluasi model
+precipitation;Dipertahankan;Tetap digunakan untuk evaluasi model
+relative_humidity_2m;Dipertahankan;Tetap digunakan untuk evaluasi model
+temp_rolling_mean_3h;Dipertahankan;Memiliki VIF tinggi dan berkaitan dengan fitur suhu lainnya
+temperature_2m;Dipertahankan;Tetap digunakan untuk evaluasi model
+temperature_lag_1h;Dipertahankan;Memiliki VIF tinggi dan menyimpan informasi suhu sebelumnya
+wind_speed_10m;Dipertahankan;Tetap digunakan untuk evaluasi model

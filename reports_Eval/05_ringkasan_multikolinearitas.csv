@@ -1,0 +1,12 @@
+fitur;VIF;terlibat_korelasi_tinggi;VIF_di_atas_10
+hour_cos;10.272981140562148;True;True
+humidity_category_code;;True;False
+humidity_wind_interaction;23.88407595923009;True;True
+is_night;5.227652977091578;True;False
+is_wet_hour;1.4236413719023195;True;False
+precipitation;1.3775246929504459;True;False
+relative_humidity_2m;11.555926546504335;True;True
+temp_rolling_mean_3h;95.48145651136097;True;True
+temperature_2m;26.280923075360924;True;True
+temperature_lag_1h;52.49426317002702;True;True
+wind_speed_10m;32.50260947794363;True;True

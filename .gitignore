@@ -1,0 +1,21 @@
+
+# File sementara Python
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoint
+.ipynb_checkpoints/
+
+# Environment Python
+venv/
+.venv/
+
+# Cache Streamlit
+.streamlit/secrets.toml
+
+# File sistem Windows
+Thumbs.db
+Desktop.ini
+
+# File sementara
+*.log
