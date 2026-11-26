@@ -1,0 +1,52 @@
+
+MODEL CARD - PREDIKSI SUHU 1 JAM KE DEPAN
+
+1. Nama Model
+Random Forest Regressor
+
+2. Tujuan
+Memprediksi suhu satu jam ke depan berdasarkan
+data cuaca per jam di wilayah Balige.
+
+3. Dataset
+Dataset temperatur_balige.csv
+
+4. Pembagian Data
+Training: 6127 data
+Validation: 1313 data
+Testing: 1313 data
+
+Pembagian dilakukan secara kronologis.
+
+5. Preprocessing
+- Median imputation dan StandardScaler
+  untuk fitur numerik.
+- Most frequent imputation dan OneHotEncoder
+  untuk fitur kategori.
+- Preprocessing di-fit menggunakan data training.
+
+6. Model
+Random Forest Regressor
+n_estimators = 100
+max_depth = 10
+random_state = 42
+
+7. Hasil Evaluasi Data Test
+MAE: 0.4227
+RMSE: 0.6431
+R2: 0.9028
+
+8. Kesimpulan
+Random Forest dipilih karena memberikan hasil
+terbaik pada data validation dibandingkan model
+lain yang diuji.
+
+Model memperoleh hasil evaluasi yang baik pada
+data test. Namun, masih terdapat beberapa prediksi
+dengan kesalahan yang cukup besar.
+
+9. Batasan
+Model dievaluasi menggunakan dataset dan periode
+pengujian yang tersedia. Hasilnya belum menjamin
+performa yang sama pada periode atau kondisi cuaca
+lain.

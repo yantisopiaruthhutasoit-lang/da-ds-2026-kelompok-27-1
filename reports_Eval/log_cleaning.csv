@@ -1,4 +1,0 @@
-langkah,kolom,baris_sebelum,baris_sesudah,baris_terdampak,tindakan,alasan
-Validasi waktu,time,8758,8757,1,Menghapus timestamp kosong,Timestamp diperlukan untuk analisis runtun waktu.
-Duplikat persis,semua kolom,8757,8757,0,Menghapus data duplikat,Mencegah data dihitung dua kali.
-Timestamp ganda,time,8757,8757,0,Mempertahankan satu timestamp,Setiap waktu idealnya memiliki satu observasi.

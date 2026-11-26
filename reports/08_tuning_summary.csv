@@ -1,0 +1,7 @@
+keterangan,hasil
+Model sebelum tuning,Random Forest
+Model setelah tuning,Random Forest Tuning
+Parameter terbaik,"{'model__max_depth': 15, 'model__min_samples_leaf': 2, 'model__n_estimators': 200}"
+MAE Cross Validation terbaik,0.4262
+Model terpilih,Random Forest Sebelum Tuning
+MAE validation model terpilih,0.4247
